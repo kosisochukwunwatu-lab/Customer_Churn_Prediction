@@ -1,0 +1,8 @@
+numpy
+pandas
+kagglehub
+matplotlib
+joblib
+pickle
+scikit-learn
+python 3.13.9
