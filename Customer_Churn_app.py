@@ -43,39 +43,39 @@ with st.form("customer_information_form"):
     )
     
     multiple_lines = st.selectbox(
-        "Multiple Lines", ["Yes", "No", "No phone service"]
+        "Multiple Lines", ["Yes", "No", "No Phone Service"]
     )
     
     internet_service = st.selectbox(
-        "Internet Service", ["DSL", "Fiber optic", "No"]
+        "Internet Service", ["Dsl", "Fiber Optic", "No"]
         )
     
     online_security = st.selectbox(
-        "Online security", ["Yes", "No", "No internet service"]
+        "Online security", ["Yes", "No", "No Internet Service"]
     )
     
     online_backup = st.selectbox(
-        "Online Backup", ["Yes", "No", "No internet service"]
+        "Online Backup", ["Yes", "No", "No Internet Service"]
     )
     
     device_protection = st.selectbox(
-        "Device Protection", ["Yes", "No", "no internet service"]
+        "Device Protection", ["Yes", "No", "No Internet Service"]
     )
     
     tech_support = st.selectbox(
-        "Tech Support", ["Yes", "No", "No internet service"]
+        "Tech Support", ["Yes", "No", "No Internet Service"]
     )
     
     streaming_tv = st.selectbox(
-        "Streaming TV", ["Yes", "No", "No internet service"]
+        "Streaming TV", ["Yes", "No", "No Internet Service"]
     )
     
     streaming_movies = st.selectbox(
-        "Streaming Movies", ["Yes", "No" "no internet"]
+        "Streaming Movies", ["Yes", "No", "No Internet Service"]
     )
     
     contract = st.selectbox(
-        "Contract", ["Month-to-month", "One year", "Two years"]
+        "Contract", ["Month-To-Month", "One Year", "Two Years"]
     )
     
     paperless_billing = st.selectbox(
@@ -87,8 +87,8 @@ with st.form("customer_information_form"):
         [
             "Electronic Check",
             "Mailed Check",
-            "Bank Transfer (automatic)",
-            "Credit Card (automatic)"
+            "Bank Transfer (Automatic)",
+            "Credit Card (Automatic)"
         ]
     )
     
